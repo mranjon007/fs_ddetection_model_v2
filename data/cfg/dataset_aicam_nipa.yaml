@@ -1,0 +1,33 @@
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+train:  [
+          # /home/apetech2/Datasets/obj_detection_aicam/legacy_dataset, 
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/201000_imgtxt_annotated_jyb,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/203000_imgtxt_annotated_ksh,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/204000_imgtxt_annotated_lhs,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/210000_imgtxt_annotated_khd,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/211000_imgtxt_annotated_lhs,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling,
+
+          # ai cam added dataset
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/crowdhuman_2318_person_dataset_for_lpr,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/images_labels_from_coco_with_car_license_plate_person,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/images_label_from_bdd100k_with_car_license_plate,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd_crop,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mithun_1_1000,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/car_full_img_labeling_147/images/train/obj_train_data,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+          
+        ] # train images
+# val: /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb # val images
+# val: /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling # val images
+# val: /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated
+val: /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+# Classes
+nc: 4  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate']  # class names

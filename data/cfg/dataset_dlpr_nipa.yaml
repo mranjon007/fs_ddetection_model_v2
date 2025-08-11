@@ -1,0 +1,28 @@
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+train:  [
+          /home/work/.datasets01/object_det/cocodatasets, 
+          /home/work/.datasets01/object_det/pgs_dataset/201000_imgtxt_annotated_jyb,
+          /home/work/.datasets01/object_det/pgs_dataset/203000_imgtxt_annotated_ksh,
+          /home/work/.datasets01/object_det/pgs_dataset/204000_imgtxt_annotated_lhs,
+          /home/work/.datasets01/object_det/pgs_dataset/205522_imgtxt_annotated_jyb,
+          /home/work/.datasets01/object_det/pgs_dataset/210000_imgtxt_annotated_khd,
+          /home/work/.datasets01/object_det/pgs_dataset/211000_imgtxt_annotated_lhs,
+          /home/work/.datasets01/object_det/pgs_dataset/034000_imgtxt_annotated_lyg,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_1,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_2,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_3,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_4,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_5,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_6,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_7,
+          /home/work/.datasets01/object_det/seo_dataset/Front_LP/frontimage0_8,
+        ] # train images
+val: /home/work/.datasets01/object_det/pgs_dataset/20241108_evaluate_labeling # val images
+# val: /home/apetech2/sub_drive/dataset/obj_detection/pgs_dataset/20241108_evaluate_labeling # val images
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+# Classes
+nc: 4  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate']  # class names

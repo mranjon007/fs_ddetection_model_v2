@@ -1,0 +1,66 @@
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+
+# mount_path = /mnt/HDD-1/dataset/num_plate/*   // idk maybe 12 or 17
+
+# fssv5 60 server docker - ed_team
+
+
+train:  [
+      ########### idk server #################################
+
+      #     '/datasets/num_plate/train/lpr_dataset/ai_hub_ocr/train', 
+      #     '/datasets/num_plate/train/lpr_dataset/ai_hub_ocr/val_train_9500', 
+      #     '/datasets/num_plate/train/lpr_dataset/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_1/after_naming/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_2/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_3/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_4/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_5/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_6/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_7/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_8/after_naming',
+      #     '/datasets/num_plate/train/finetree/241022/ksh_modify',
+      #     '/datasets/num_plate/train/finetree/250123/after_naming',
+      #     '/datasets/num_plate/train/finetree/250211/after_naming',
+      #     '/datasets/num_plate/train/lpr_dataset/green_plate/merge_250221',
+      #     '/datasets/num_plate/train/lpr_dataset/green_plate/merge_cji_250224',
+
+      ########## idk end ##############################
+
+      ########### fssv5 60 server start #################################
+      '/datasets/finetree/train/num_plate/seo_dataset',
+      '/datasets/finetree/train/num_plate/ai_hub_ocr',
+      '/datasets/finetree/train/num_plate/dataset_mithun',
+      '/datasets/finetree/train/num_plate/ocr_evaluate',
+      '/datasets/finetree/train/num_plate/250123/after_naming',
+      '/datasets/finetree/train/num_plate/250211/after_naming',
+      '/datasets/finetree/train/num_plate/after_naming',
+      '/datasets/finetree/train/num_plate/khd',
+      '/datasets/finetree/train/num_plate/ksh_modify',
+      ########### fssv5 60 server end #################################
+          ] # train images
+          
+val: [
+      ########### idk server #################################
+      # '/datasets/num_plate/val/ai_hub_ocr_val_500',
+      # '/datasets/num_plate/val/evaluate/merge_250213_250219',
+      # '/datasets/num_plate/val/finetree_241022_khd',
+      # '/datasets/num_plate/val/ocr_evaluate',
+      # '/datasets/num_plate/val/evaluate/green_plate/250224_from_finetree/after_naming',
+      ########## idk end ##############################
+
+      ########### fssv5 60 server start #################################
+      '/datasets/finetree/valid/num_plate/green_plate/250224_from_finetree/after_naming',
+      '/datasets/finetree/valid/num_plate/green_plate/',
+      ########### fssv5 60 server end #################################
+      ] # val images
+      
+
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+
+# Classes
+nc: 4  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate']  # class names

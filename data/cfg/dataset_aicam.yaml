@@ -1,0 +1,74 @@
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+train:  [
+          # /home/apetech2/Datasets/obj_detection_aicam/legacy_dataset, 
+          /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/201000_imgtxt_annotated_jyb,
+          /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/203000_imgtxt_annotated_ksh,
+          /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/204000_imgtxt_annotated_lhs,
+          /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb,
+          /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/210000_imgtxt_annotated_khd,
+          /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/211000_imgtxt_annotated_lhs,
+
+          # ai cam added dataset
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/crowdhuman_2318_person_dataset_for_lpr,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/images_labels_from_coco_with_car_license_plate_person,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/images_label_from_bdd100k_with_car_license_plate,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd_crop,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mithun_1_1000,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/car_full_img_labeling_147/images/train/obj_train_data,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mb_dataset_3_part_01_0_50,
+
+        #   /home/apetech2/sub_drive/dataset/obj_detection/aicam_added/vlc-record-2025-04-04-16h13m59s-rtsp___210_imgtxt,
+
+          # ai cam - black box dataset
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20190115_011823_F, 
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_054642_F,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055042_F, 
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055142_F, 
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_032939_F, 
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_035439_F,
+          # /home/apetech2/Datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20231107_072429_F,
+
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/101to200_khd_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/1to100_khd_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/201to300_khd_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/2701to2800_lhs_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/2801to2900_lhs_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/2901to3000_lhs_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/3001to3100_lhs_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/301to400_khd_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/3101to3200_lhs_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/401to500_khd_f,
+          # /home/apetech2/Datasets/obj_detection_aicam/solvo_dataset/images/901to1000_mb_f,
+          # for flame
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0002,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0003,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0004,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0001,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0002,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0003,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0004,
+          /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/roboflow_fire_detection,
+          /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/vlc_sample,
+          /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/indoor_flame_detection_dataset/final_dataset,
+          # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/fire_evaludata,
+
+
+          
+        ] # train images
+# val: /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb # val images
+# val: /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling # val images
+val: [
+  # /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/roboflow_fire_detection,
+  /home/apetech2/Datasets/obj_detection_aicam/flame_dataset/fire_evaludata,
+  /home/apetech2/Datasets/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling,
+  # /home/apetech2/sub_drive/dataset/obj_detection/aicam_added/vlc-record-2025-04-04-16h13m59s-rtsp___210_imgtxt,
+]
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+# Classes
+nc: 5  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate', 'flame']  # class names

@@ -1,0 +1,81 @@
+
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+train:  [         
+          
+          ######## nipa path start ############
+          /home/work/.datasets01/datasets/obj_detection_aicam/cocodatasets, 
+          # /home/work/.datasets01/datasets/obj_detection_aicam/legacy_dataset, 
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/201000_imgtxt_annotated_jyb,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/203000_imgtxt_annotated_ksh,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/204000_imgtxt_annotated_lhs,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/210000_imgtxt_annotated_khd,
+          /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/211000_imgtxt_annotated_lhs,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_1,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_2,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_3,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_4,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_5,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_6,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_7,
+          /home/work/.datasets01/datasets/obj_detection_aicam/seo_dataset/Front_LP/frontimage0_8,
+
+          # ai cam added dataset
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/crowdhuman_2318_person_dataset_for_lpr,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/images_labels_from_coco_with_car_license_plate_person,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/images_label_from_bdd100k_with_car_license_plate,
+          /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated,
+          /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd_crop,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mithun_1_1000,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/car_full_img_labeling_147/images/train/obj_train_data,
+          /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mb_dataset_3_part_01_0_50,
+
+          # ai cam - black box dataset
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20190115_011823_F, 
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_054642_F,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055042_F, 
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055142_F, 
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_032939_F, 
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_035439_F,
+          # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20231107_072429_F,
+
+          # ai cam - flame dataset
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/D_Fire_filtered_v2_reproc, # bad dataset like a MR. China Gu
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/roboflow_flame_smoke, # bad dataset like a MR.Gu
+
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/roboflow_fire_detection_reroc,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/roboflow_vehicle_only_somke,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our/0627/020000,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our/0627/021000,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our/0705/000000,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our/0705/001000,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our/0705/002000,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our/0705/235000,
+          /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/vlc_sample_reproc_v2,
+          ######## nipa path  end ############
+
+        ] # train images
+
+        
+val: [
+  
+
+  ######## nipa path  start ############
+  /home/work/.datasets01/datasets/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling,
+  # /home/work/.datasets01/datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+  # /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset/new_fire_smoke_evalue,
+  # /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/smoke_our_evalue,
+  # /home/work/.datasets01/datasets/obj_detection_aicam/flame_dataset_origin/vlc_sample_evalue,
+  # /datasets/antkr/obj_detection_aicam/garbage_data_for_test/train_data_check,
+  ######## nipa path  end ############
+  
+] # val images
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+# Classes
+nc: 6  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate', 'flame', 'smoke']  # class names
+

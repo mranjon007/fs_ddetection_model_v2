@@ -1,0 +1,48 @@
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+train:  [
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/ai_hub_ocr/train', 
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/ai_hub_ocr/val_train_9500', 
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/green_plate/merge_250221',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/green_plate/merge_cji_250224',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/ocr_evaluate',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_1/after_naming/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_2/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_3/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_4/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_5/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_6/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_7/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/lpr_dataset/seo_dataset/crop_imgs_8/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/20250226_lpr/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/20250228_lpr/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/20250305_lpr/after_naming',          
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/241022/ksh_modify',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/250123/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/250211/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/250306_from_finetree_v1_lpr/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/2505_ver_1_lpr/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/2505_ver_2_lpr/after_naming',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/aicam_lpr/20250529_v2_lpr_data',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/aicam_lpr/250602_lpr_data',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/aicam_lpr/lpr_data',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/dataset_mithun',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/finetree_241022_khd',
+          '/home/work/.datasets01/datasets/license_plate/num_plate/train/finetree/merge_250213_250219',
+          # '/home/work/.datasets01/datasets/license_plate/generated'
+          # '/home/work/.datasets01/num_plate/finetree_20241022_lpr_data/khd',
+        ]
+
+val: [
+        '/home/work/.datasets01/datasets/license_plate/num_plate/val/ai_hub_ocr_val_500',       
+        '/home/work/.datasets01/datasets/license_plate/num_plate/val/evaluate/green_plate/250224_from_finetree/after_naming',
+        '/home/work/.datasets01/datasets/license_plate/num_plate/val/new_evalue',
+  ] # val images
+
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+# Classes
+nc: 4  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate']  # class names

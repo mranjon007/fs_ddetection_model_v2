@@ -1,0 +1,153 @@
+
+# Please insure that your custom_dataset are put in same parent dir with YOLOv6_DIR
+train:  [         
+          ######### fssv3 path  start ############
+          # /workspace/dataset/obj_detection_aicam/legacy_dataset, 
+          # /workspace/dataset/obj_detection_aicam/pgs_dataset/201000_imgtxt_annotated_jyb,
+          # /workspace/dataset/obj_detection_aicam/pgs_dataset/203000_imgtxt_annotated_ksh,
+          # /workspace/dataset/obj_detection_aicam/pgs_dataset/204000_imgtxt_annotated_lhs,
+          # /workspace/dataset/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb,
+          # /workspace/dataset/obj_detection_aicam/pgs_dataset/210000_imgtxt_annotated_khd,
+          # /workspace/dataset/obj_detection_aicam/pgs_dataset/211000_imgtxt_annotated_lhs,
+
+          # # ai cam added dataset
+          # /workspace/dataset/obj_detection_aicam/aicam_added/crowdhuman_2318_person_dataset_for_lpr,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/images_labels_from_coco_with_car_license_plate_person,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/images_label_from_bdd100k_with_car_license_plate,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd_crop,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mithun_1_1000,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/car_full_img_labeling_147/images/train/obj_train_data,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mb_dataset_3_part_01_0_50,
+
+          # # ai cam - black box dataset
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20190115_011823_F, 
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_054642_F,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055042_F, 
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055142_F, 
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_032939_F, 
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_035439_F,
+          # /workspace/dataset/obj_detection_aicam/aicam_added/black_box/20250411/REC_20231107_072429_F,
+
+          # # ai cam - flame dataset
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0002,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0003,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0004,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0001,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0002,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0003,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0004,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/roboflow_fire_detection,
+          # /workspace/dataset/obj_detection_aicam/flame_dataset/250523_flame_smoke,
+          ######## fssv3 path  end ############
+
+          ######## fsai5 path  start ############
+          # /datasets/obj_detection_aicam/legacy_dataset, 
+          # /datasets/obj_detection_aicam/pgs_dataset/201000_imgtxt_annotated_jyb,
+          # /datasets/obj_detection_aicam/pgs_dataset/203000_imgtxt_annotated_ksh,
+          # /datasets/obj_detection_aicam/pgs_dataset/204000_imgtxt_annotated_lhs,
+          # /datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb,
+          # /datasets/obj_detection_aicam/pgs_dataset/210000_imgtxt_annotated_khd,
+          # /datasets/obj_detection_aicam/pgs_dataset/211000_imgtxt_annotated_lhs,
+
+          # # ai cam added dataset
+          # /datasets/obj_detection_aicam/aicam_added/crowdhuman_2318_person_dataset_for_lpr,
+          # /datasets/obj_detection_aicam/aicam_added/images_labels_from_coco_with_car_license_plate_person,
+          # /datasets/obj_detection_aicam/aicam_added/images_label_from_bdd100k_with_car_license_plate,
+          # /datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated,
+          # /datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd_crop,
+          # /datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mithun_1_1000,
+          # /datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/car_full_img_labeling_147/images/train/obj_train_data,
+          # /datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+          # /datasets/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mb_dataset_3_part_01_0_50,
+
+          # # ai cam - black box dataset
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20190115_011823_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_054642_F,
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055042_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055142_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_032939_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_035439_F,
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20231107_072429_F,
+
+          # # ai cam - flame dataset
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0002,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0003,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0004,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0001,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0002,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0003,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0004,
+          # /datasets/obj_detection_aicam/flame_dataset/roboflow_fire_detection,
+          ######## fsai5 path  end ############
+
+
+
+          ######### fssv5 path start ############ *** docker - ed_team ***
+          /datasets/obj_detection_aicam/legacy_dataset, 
+          /datasets/obj_detection_aicam/pgs_dataset/201000_imgtxt_annotated_jyb,
+          /datasets/obj_detection_aicam/pgs_dataset/203000_imgtxt_annotated_ksh,
+          /datasets/obj_detection_aicam/pgs_dataset/204000_imgtxt_annotated_lhs,
+          /datasets/obj_detection_aicam/pgs_dataset/205522_imgtxt_annotated_jyb,
+          /datasets/obj_detection_aicam/pgs_dataset/210000_imgtxt_annotated_khd,
+          /datasets/obj_detection_aicam/pgs_dataset/211000_imgtxt_annotated_lhs,
+
+          # ai cam added dataset
+          # /datasets/antkr/obj_detection_aicam/aicam_added/crowdhuman_2318_person_dataset_for_lpr,
+          # /datasets/antkr/obj_detection_aicam/aicam_added/images_labels_from_coco_with_car_license_plate_person,
+          # /datasets/antkr/obj_detection_aicam/aicam_added/images_label_from_bdd100k_with_car_license_plate,
+          /datasets/antkr/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/jyb_117_license_annotated,
+          /datasets/antkr/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd_crop,
+          /datasets/antkr/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mithun_1_1000,
+          /datasets/antkr/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/car_full_img_labeling_147/images/train/obj_train_data,
+          /datasets/antkr/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/khd/250410_khd_afternoon,
+          /datasets/antkr/obj_detection_aicam/aicam_added/aihub_cctv_car/cvat/mb_dataset_3_part_01_0_50,
+
+          # ai cam - black box dataset
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20190115_011823_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_054642_F,
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055042_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230802_055142_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_032939_F, 
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20230807_035439_F,
+          # /datasets/obj_detection_aicam/aicam_added/black_box/20250411/REC_20231107_072429_F,
+
+          # ai cam - flame dataset
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0002,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0003,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0004,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0001,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0002,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0003,
+          # /datasets/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_night/0004,
+          /datasets/obj_detection_aicam/flame_dataset/roboflow_flame_smoke,
+          # /datasets/antkr/obj_detection_aicam/flame_dataset/D_Fire_filtered_v2,
+          /datasets/obj_detection_aicam/flame_dataset/D_Fire_filtered_v2_reproc,
+          /datasets/obj_detection_aicam/flame_dataset/vlc_sample_reproc,
+          ######### fssv5 path  end ############
+
+        ] # train images
+
+        
+val: [
+  ######### fssv3 path  start ############
+  # /workspace/dataset/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling,
+  # /workspace/dataset/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0001,
+  ######## fssv3 path  end ############
+
+  ######## fssv5 path  start ############
+  /datasets/antkr/obj_detection_aicam/pgs_dataset/20241108_evaluate_labeling,
+  /datasets/antkr/obj_detection_aicam/flame_dataset/fire_evaludata,
+  # /datasets/antkr/obj_detection_aicam/flame_dataset/aihub_58data_flame/outdoor_day/0001,
+  # /datasets/antkr/obj_detection_aicam/garbage_data_for_test/train_data_check,
+  ######## fssv5 path  end ############
+
+] # val images
+# test: ../custom_dataset/images/test # test images (optional)
+
+# whether it is coco dataset, only coco dataset should be set to True.
+is_coco: False
+# Classes
+nc: 6  # number of classes
+names: ['person', 'car', 'motorcycle', 'lincese_plate', 'flame', 'smoke']  # class names
